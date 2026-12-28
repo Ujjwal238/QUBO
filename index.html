@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reducing Lagrangian Suboptimality in Multi-Agent Path Finding via Entropy and Graph Decomposition</title>
+<meta name="description" content="A playable 3D talk about ERLCG, a new algorithm for multi-agent path finding: half game, half presentation. A hundred robots in a real maze show the problem, one equation splits the solver’s starting gap into three parts, and a toy train introduces the algorithm built around it. One small town with six robots then runs every step: choose who plans first at the tunnel, set the toll at the crossroads, split the town into islands. Then come Table 1 on seven real maps, a scene that places the split puzzles on a quantum chip, and the whole algorithm step by step. Soft pastel toy world, moved on with the space bar or a clicker.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-label="A toy town with a tunnel, a crossroads and six robots"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<div id="hud">
+  <p id="chapter"><span id="chapterName">The problem</span><span id="fixes" role="img" hidden></span></p>
+  <p id="score" hidden><span id="scoreName">Total steps</span><b id="scoreNum">0</b></p>
+</div>
+
+<main id="card" aria-live="polite"><div id="content"></div>
+  <nav id="nav">
+    <button id="back" type="button" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5 8 12l6.5 7"/></svg></button>
+    <button id="next" type="button">Play</button>
+  </nav>
+</main>
+
+<div id="tools">
+  <button id="mute" type="button" aria-pressed="false">Sound on</button>
+  <button id="full" type="button">Full screen</button>
+</div>
+<p id="nogl" hidden>This game needs WebGL, which is switched off in this browser. Try a current version of Chrome, Edge, Safari or Firefox.</p>
+
+<script src="three.bundle.js"></script>
+<script src="results.js"></script>
+<script src="planner.js"></script>
+<script src="stage.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
